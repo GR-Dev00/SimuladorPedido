@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SimuladorPedido</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body> 
+    <!--Container principal da página-->
+    <div class="container">
+        <!--Título principal-->
+        <h1> 🍔 Simulador de Pedido do TDS261T</h1>
+        <!--Subtítulo-->
+        <p class="subtitulo">
+            Bem-vindo a lancheria do TDS! Aqui você come mais e paga menos! 🤑😋
+        </p>
+        <!--Área que contém todos os produtos-->
+        <div class="cards">
+            <!--CARD = UM PRODUTO-->
+            <!-- Usamos label para que clicar no card marque checkbox-->
+            <label class="card">
+                <!--Checkbox que identifica se o item está selecionado-->
+                <input type="checkbox" id="burguer">
+                <!--Imagem do produto-->
+                <img src="assets/burguer.png" alt="Hámburguer">
+                <!--Nome do produto-->
+                <h2> Hambúrguer</h2>
+                <p> Pão, carne de rato, queijo, tomate, alface, cebola.</p>
+                <!--Preço-->
+                <span> R$ 25,00</span>
+            </label>
+
+            <label class="card">
+                <input type="checkbox" id="fries">
+                <img src="assets/fries.png" alt="batata">
+                <h2> Batata Frita (G)</h2>
+                <p> Batata e uma porrada de conservantes.</p>
+                <span> R$ 20,00</span>
+            </label>
+
+            <label class="card">
+                <input type="checkbox" id="nugget">
+                <img src="assets/nugget.png" alt="nugget">
+                <h2> Nugget (1 uni.)</h2>
+                <p> Gegagedigedagedago.</p>
+                <span> R$ 67,67</span>
+            </label>
+
+            <label class="card">
+                <input type="checkbox" id="pizza">
+                <img src="assets/pizza.png" alt="pizza">
+                <h2> Pizza (Família)</h2>
+                <p> Brócolis, brócolis, brócolis, brócolis, brócolis.</p>
+                <span> R$ 90,00</span>
+            </label>
+
+            <label class="card">
+                <input type="checkbox" id="icecream">
+                <img src="assets/icecream.png" alt="sorvete">
+                <h2> Sorvete de morango</h2>
+                <p> Sorvete de morango, calda de morango, morango.</p>
+                <span> R$ 16,00</span>
+            </label>
+
+            <label class="card">
+                <input type="checkbox" id="coke">
+                <img src="assets/coke.png" alt="coca-cola">
+                <h2> Coca-Cola</h2>
+                <p> Não é Pepsi.</p>
+                <span> R$ 12,00</span>
+            </label>
+
+            <label class="card">
+                <input type="checkbox" id="frutas">
+                <img src="assets/frutas.png" alt="salada de frutas">
+                <h2> Salada de frutas do Cariani</h2>
+                <p> Iogurte, frutas, pica, whey.</p>
+                <span> R$ 24,00</span>
+            </label>
+
+        </div>
+        <!--Botão que chama a função calcular() para somar o pedido-->
+         <button onclick="calcular()"> calcular Pedido</button>
+        <!--Área de resultado do pedido-->
+        <div id="resultado" class="resultado"></div>
+    </div>
+    <script src="script.js"></script>
+
+</body>
+</html>

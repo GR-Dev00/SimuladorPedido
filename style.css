@@ -1,0 +1,86 @@
+body{
+    margin: 0;
+
+    /*Fonte do texto*/
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    background-color: crimson;
+    color: black;
+}
+/*Container central da página*/
+.container{
+    max-width: 1100px; /*Largura máxima*/
+    margin: 30px auto; /*centraliza*/
+    padding: 20px;
+    text-align: center;
+}
+h1{
+    color: white;
+}
+.subtitulo{
+    color: white;
+    margin-bottom: 30px;
+}
+/*Área dos Cards*/
+.cards{
+    display: flex; /*Coloca lado a lado*/
+    flex-wrap: wrap; /*Quebra a linha*/
+    justify-content: center;
+    gap: 20px; /*Espaço entre cards*/
+}
+.card{
+    width: 220px;
+    background-color: rgb(250, 90, 104);
+    border-radius: 16px; /*Arredonda as bordas*/
+    padding: 15px;
+    box-shadow: 0 4px 12px black;
+    cursor: pointer;
+
+    /*Animação*/
+    transition: transform 0.2;
+    position: relative;
+}
+
+/*Efeito de mouse ao passar*/
+.card:hover{
+    transform: scale(1.03);
+}
+/*Checkbox dentro card*/
+.card input{
+    position: absolute;
+    top: 15px;
+    left: 15px;
+}
+/*Imagem*/
+.card img{
+    width: 100%;
+    height: 140px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+/*Nome do produto*/
+.card h2{
+    color: white;
+}
+/*Preço*/
+.card span{
+    font-weight: bold;
+}
+/*Botão*/
+button{
+    margin-top: 30px;
+    padding: 14px 28px;
+    background-color: brown;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+}
+/*Resultado*/
+.resultado{
+    margin-top: 30px;
+    background-color: white;
+    padding: 20px;
+    border-radius: 16px;
+    box-shadow: 0 4px 12px black;
+    text-align: left;
+}
